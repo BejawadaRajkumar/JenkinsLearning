@@ -1,0 +1,5 @@
+package com.example.booklibrary.entity;
+
+public class Book {
+
+}
