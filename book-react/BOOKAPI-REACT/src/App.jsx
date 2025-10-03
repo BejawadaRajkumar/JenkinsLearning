@@ -7,7 +7,9 @@ import Favorites from "./pages/Favorites";
 
 function App() {
   return (
-    <BrowserRouter>
+    // If the app is served from a sub-path (vite `base` set to '/bookapi/'),
+    // BrowserRouter needs the same basename so client-side routes resolve correctly.
+    <BrowserRouter basename="/bookapi">
       <Navbar />
       <Routes>
         <Route path="/" element={<BookList />} />
